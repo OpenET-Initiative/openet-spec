@@ -1,9 +1,10 @@
 # Working Group Meeting Agendas Tracking
 
-## First Meeting (Date: TBD)
+## First Meeting (Date: 9th Dec)
 
-* discussion on alignment of vision, scope, and target users
-* agreement and approval of working group governance structure (roles, expectations)
-* outline contribution and decision-making process 
-* propose initial workstreams and owners
-* agree on communication channels and meeting cadence
+* Welcome and check-ins
+* Gather current pain points from the current representatives 
+* Vision, scope, and target users of OpenET
+* Discussion on governance and contribution process
+* Define candidate workstreams and their owners
+* Fix communication channels, meeting cadence, and next meeting date 

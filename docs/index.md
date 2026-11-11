@@ -2,6 +2,8 @@
 
 OpenET addresses a long-standing fragmentation problem in the eye-tracking ecosystem, where researchers and developers must navigate a complex landscape of device-specific SDKs, programming languages, and incompatible data formats. Currently, integrating multiple eye trackers into a single experimental or analytical pipeline requires substantial custom engineering effort, often resulting in duplicated work and reduced reproducibility.
 
+Read the paper: [Saxena, S., Fink, L. (2026). OpenET: Converging on Open Standards for Hardware-Interfacing and Data-Sharing in Eye-Tracking. *Communications in Computer and Information Science, Springer Nature*. https://doi.org/10.1007/978-3-032-30819-1_62](https://doi.org/10.1007/978-3-032-30819-1_62)
+
 ## Motivation
 
 ![fragmentation-problem](assets/frag1-v2.jpg)
