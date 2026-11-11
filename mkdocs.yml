@@ -50,7 +50,7 @@ nav:
 plugins:
   - search
   - awesome-pages
-  - git-revision-date-localized
+  # - git-revision-date-localized
   - asyncapi
   - swagger-ui-tag:
       docExpansion: "list" #full or none
