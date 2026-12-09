@@ -2,7 +2,7 @@
 
 ## **1. Mission**
 
-The OpenET Working Group aims to develop and maintain open, interoperable specifications for eye-tracking device interfaces and data exchange. The group operates under a community-driven, consensus-based model to ensure that OpenET remains relevant, inclusive, and broadly adoptable across research, industry, and hardware ecosystems.
+The OpenET Working Group aims to develop and maintain open, interoperable specifications for eye-tracking. The initial specifications are targeted towards device interfaces and data exchange. The group operates under a community-driven, consensus-based model to ensure that OpenET remains relevant, inclusive, and broadly adoptable across research, industry, and hardware ecosystems.
 
 The mission is to enable researchers, developers, and device manufacturers to collaboratively define shared specifications, schemas, and tools that support interoperability, reproducibility, and scalability in eye-tracking systems.
 
@@ -98,7 +98,7 @@ All contributions are tracked through this public repository and discussion plat
 
 ## **7. Level of Confidentiality**
 
-Access to W3C information, where relevant, should be defined in three principal levels of public, Member-only, and Team-only.
+Access to OpenET information, where relevant, should be defined in three principal levels of public, Member-only, and Team-only.
 
 * All discussions, decisions, and artifacts are *public*
 * Regular updates and releases are communicated through community channels
